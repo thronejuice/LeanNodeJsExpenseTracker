@@ -1,0 +1,17 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "A command-line expense tracker application built with Node.js",
+  "main": "src/cli.js",
+  "bin": {
+    "expense-tracker": "./bin/expense-tracker.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bin/expense-tracker.js",
+    "test": "node --test tests/expenseTracker.test.js"
+  },
+  "keywords": ["expense", "tracker", "cli", "finance"],
+  "author": "",
+  "license": "MIT"
+}

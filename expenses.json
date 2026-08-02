@@ -1,0 +1,22 @@
+{
+  "expenses": [
+    {
+      "id": 1,
+      "date": "2026-08-02",
+      "description": "Lunch",
+      "amount": 20,
+      "category": "General"
+    },
+    {
+      "id": 3,
+      "date": "2026-08-02",
+      "description": "Groceries",
+      "amount": 15,
+      "category": "General"
+    }
+  ],
+  "budgets": {
+    "2026-08": 25
+  },
+  "nextId": 4
+}
